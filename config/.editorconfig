@@ -1,0 +1,63 @@
+# =============================================================================
+#  .editorconfig - プロジェクト横断のエディタ設定
+#  Vim, VS Code, IntelliJ 等が自動で読む
+#  Author  : github.com/rxxuzi
+# =============================================================================
+
+root = true
+
+# デフォルト
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 4
+
+# Web系
+[*.{js,jsx,ts,tsx,vue,svelte}]
+indent_size = 2
+
+[*.{css,scss,less,html}]
+indent_size = 2
+
+[*.{json,yaml,yml,toml}]
+indent_size = 2
+
+# Rust
+[*.rs]
+indent_size = 4
+
+# Go (タブ文化)
+[*.go]
+indent_style = tab
+indent_size = 4
+
+# Python
+[*.py]
+indent_size = 4
+
+# Ruby
+[*.rb]
+indent_size = 2
+
+# Shell
+[*.{sh,bash}]
+indent_size = 4
+
+# Makefile (タブ必須)
+[Makefile]
+indent_style = tab
+
+[*.mk]
+indent_style = tab
+
+# Markdown
+[*.md]
+trim_trailing_whitespace = false
+indent_size = 2
+
+# Git
+[.gitmodules]
+indent_style = tab

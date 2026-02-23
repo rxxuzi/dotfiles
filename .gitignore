@@ -1,0 +1,19 @@
+# Local overrides (machine-specific, never committed)
+*.local
+
+# Theme state files
+.current_theme
+.current_colorscheme
+.current_prompt
+
+vim/.current_colorscheme
+
+# Generated vim colorschemes
+vim/colors/
+
+# Backups
+*.bak
+*~
+*.swp
+*.swo
+bin/

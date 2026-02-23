@@ -1,0 +1,70 @@
+# =============================================================================
+#  .inputrc - Readline configuration
+#  Makes bash input dramatically better.
+#  Author  : github.com/rxxuzi
+# =============================================================================
+
+# -- Completion --
+# Tab1回で候補を全部表示（デフォルトは2回必要）
+set show-all-if-ambiguous on
+
+# 大文字小文字を無視して補完
+set completion-ignore-case on
+
+# ハイフンとアンダースコアを同一視
+set completion-map-case on
+
+# 補完候補にファイルタイプを色で表示（ls --colorみたいに）
+set colored-stats on
+
+# 補完候補の共通部分を色でハイライト
+set colored-completion-prefix on
+
+# ディレクトリ補完に / を自動付与
+set mark-directories on
+set mark-symlinked-directories on
+
+# 補完候補が多すぎる時の確認を表示しない（50個以下）
+set completion-query-items 50
+
+# 補完候補を横並びでコンパクトに表示
+set print-completions-horizontally on
+
+# -- History --
+# ↑↓で「今入力中の文字列」に合う履歴だけ遡る
+# ssh[↑] → sshで始まるコマンドだけ出てくる！
+"\e[A": history-search-backward
+"\e[B": history-search-forward
+
+# Ctrl+P/N でも同じ
+"\C-p": history-search-backward
+"\C-n": history-search-forward
+
+# -- Editing --
+# Ctrl+左右で単語移動
+"\e[1;5C": forward-word
+"\e[1;5D": backward-word
+
+# Ctrl+Backspace で単語削除
+"\C-h": backward-kill-word
+
+# Ctrl+Delete で前方の単語削除
+"\e[3;5~": kill-word
+
+# -- UX --
+# ベル音を無効化（視覚ベルも消す）
+set bell-style none
+
+# 8bit文字を直接表示（日本語対応）
+set input-meta on
+set output-meta on
+set convert-meta off
+
+# vi/emacsモード表示を消す
+set show-mode-in-prompt off
+
+# ペースト時にブラケットペーストモードを使う（安全）
+set enable-bracketed-paste on
+
+# 1文字で補完候補が確定する場合は即確定
+set skip-completed-text on
